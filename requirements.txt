@@ -13,3 +13,5 @@ pydantic
 streamlit
 requests
 shap
+plotly
+scikit-learn
