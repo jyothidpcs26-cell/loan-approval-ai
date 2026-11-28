@@ -1,4 +1,7 @@
 markdown
+## 🚀 Live Deployed Application
+* **Interactive Web App (Streamlit Cloud):** https://streamlit.app
+
 # Loan Approval / Eligibility Prediction
 
 ## Data Documentation & Provenance
