@@ -1,6 +1,6 @@
 markdown
 ## 🚀 Live Deployed Application
-* **Interactive Web App (Streamlit Cloud):** https://streamlit.app
+* **Interactive Web App (Streamlit Cloud):** [https://streamlit.app](https://loan-approval-ai-mg89gktvvqxsjpgw4tbfcs.streamlit.app/)
 
 # Loan Approval / Eligibility Prediction
 
